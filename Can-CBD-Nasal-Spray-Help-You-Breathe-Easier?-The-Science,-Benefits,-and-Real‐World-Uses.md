@@ -10,7 +10,7 @@ At its core, a CBD nasal spray delivers cannabidiol (CBD), a non-psychoactive co
 
 This efficiency makes CBD nasal spray for allergies especially appealing. For allergy sufferers, quick relief is a top priority. The direct application bypasses the digestive system, targeting inflammation at the source. **Call Now : 8147967082** to speak with our team and discover the right CBD solution for your wellness needs.
 
-Why Allergy Sufferers Are Talking About CBD Nasal Spray
+**Why Allergy Sufferers Are Talking About CBD Nasal Spray**
 
 With roughly 50 million Americans dealing with allergies each year, the search for effective solutions never stops. According to the Asthma and Allergy Foundation of America, allergies are the sixth leading cause of chronic illness in the US. Traditional remedies, like antihistamines and decongestants, can bring side effects such as drowsiness or jitteriness.
 
@@ -18,11 +18,11 @@ CBD’s anti-inflammatory potential is well-documented. Studies suggest that CBD
 
 [**CBD Nasal Spray for Allergies**](https://farmulated.com/) may also avoid some of the side effects linked to traditional medications, making it an attractive alternative for those seeking a gentler approach.
 
-The Science: What Does Research Say?
+**The Science: What Does Research Say?**
 
 While CBD research is still evolving, early studies are promising. Here’s a quick overview of the science so far:
 
-•** Anti-inflammatory effects:** A 2020 study published in Frontiers in Pharmacology highlighted CBD’s ability to reduce inflammation in both animal and human models.
+• **Anti-inflammatory effects:** A 2020 study published in Frontiers in Pharmacology highlighted CBD’s ability to reduce inflammation in both animal and human models.
 
 • **Sinus and nasal relief:** Anecdotal reports suggest CBD nasal sprays may relieve symptoms like congestion, sinus pressure, and runny nose.
 
@@ -35,6 +35,8 @@ While CBD research is still evolving, early studies are promising. Here’s a qu
 How does using a CBD nasal spray stack up against other common allergy remedies? Here’s a handy comparison:
 
 <img width="590" height="306" alt="Screenshot 2026-07-31 124208" src="https://github.com/user-attachments/assets/793ad7af-cc5c-49cc-a354-67ac6606d7a4" />
+
+<img width="500" height="500" alt="download - 2026-07-31T135625 067" src="https://github.com/user-attachments/assets/99a0a455-b49d-4598-8aa6-d0ae6764c8e9" />
 
 **Key Benefits of CBD Nasal Spray for Allergies**
 
