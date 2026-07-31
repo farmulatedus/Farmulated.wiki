@@ -62,7 +62,7 @@ Not all sprays are created equal. Here’s what to consider before trying one:
 
 **3. Ingredient List:** Avoid products with artificial fragrances or preservatives.
 
-**4. Third-Party Testing:** Reputable brands make lab results accessible. Need more answers? Visit our [FAQ](https://farmulated.com/pages/faqs) Farmulated page for personalized assistance.
+**4. Third-Party Testing:** Reputable brands make lab results accessible. Need more answers? Visit our [**FAQ**](https://farmulated.com/pages/faqs) Farmulated page for personalized assistance.
 
 **5. Concentration:** Dosage matters. Most sprays deliver 5-10mg CBD per spray.
 
