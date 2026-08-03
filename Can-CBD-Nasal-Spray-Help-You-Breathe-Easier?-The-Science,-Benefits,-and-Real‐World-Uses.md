@@ -88,22 +88,22 @@ The natural wellness market is booming. Analysts predict the global CBD market c
 
 **Frequently Asked Questions**
 
-**1.** How quickly does CBD Nasal Spray work for allergies?
+**1.** **How quickly does CBD Nasal Spray work for allergies?**
 
 For most people, relief can start within 5 to 15 minutes, thanks to the fast absorption through nasal membranes.
 
-**2.** Is CBD Nasal Spray safe for daily use?
+**2.** **Is CBD Nasal Spray safe for daily use?**
 
 When used as directed, CBD nasal spray is generally considered safe for most adults. Always check ingredient lists and consult a doctor if you have health concerns.
 
-**3.** Can I use CBD Nasal Spray with traditional allergy medications?
+**3.** **Can I use CBD Nasal Spray with traditional allergy medications?**
 
 Yes, but it’s wise to discuss with a healthcare provider to prevent any potential interactions.
 
-**4.** Does CBD Nasal Spray cause a high?
+**4.** **Does CBD Nasal Spray cause a high?**
 
 No. CBD is non-psychoactive, and legal sprays contain negligible THC (less than 0.3%), so no intoxicating effects occur.
 
-**5.** Are there any age restrictions for using CBD Nasal Spray for Allergies?
+**5.** **Are there any age restrictions for using CBD Nasal Spray for Allergies?**
 
 Most products are intended for adult use. Parents should consult pediatricians before using CBD products with children.
