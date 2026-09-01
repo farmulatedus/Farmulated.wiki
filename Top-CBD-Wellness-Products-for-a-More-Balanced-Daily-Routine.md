@@ -26,12 +26,12 @@ Also remember that CBD products do not fit everyone in the same way. People reac
 
 _**[Contact Us](https://farmulated.com/pages/contact-us)**_ to compare your options and find a product that fits your preferences.
 
-Build a More Thoughtful Wellness Routine
+**Build a More Thoughtful Wellness Routine**
 
 The best routine is practical, steady and fits your needs. Whether you like oils, gummies, or creams, CBD wellness products can join healthy habits like enough sleep, balanced food, exercise and ways to manage stress.
 
 Choosing the right CBD product begins by knowing your preferences and checking quality, ingredients, labels, and tests. Spend time comparing choices. You can also visit _**[Farmulated](https://farmulated.com/)**_ to explore thoughtfully developed CBD wellness options from a clear and trusted source. Pick products that fit naturally into your daily self-care routine.
 
-Call to Action
+**Call to Action**
 
 Ready to look at your choices? Browse trusted CBD products, compare the formulas and ingredients and pick a product that fits naturally into your routine.
