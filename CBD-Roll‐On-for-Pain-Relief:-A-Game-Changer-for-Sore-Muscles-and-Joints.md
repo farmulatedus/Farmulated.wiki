@@ -58,7 +58,7 @@ _**[Contact Us](https://farmulated.com/pages/contact-us)**_ to learn more about 
 
 **Real Results: What Users are Saying**
 
-A 2022 consumer review showed that 7 out of 10 users found significant improvement in their pain levels after using high-potency CBD roll-ons. Many noted they could avoid over-the-counter painkillers completely. For those exploring high-potency CBD roll-on options, [farmulated.com](https://farmulated.com/) offers more information to help you learn about available products.
+A 2022 consumer review showed that 7 out of 10 users found significant improvement in their pain levels after using high-potency CBD roll-ons. Many noted they could avoid over-the-counter painkillers completely. For those exploring high-potency CBD roll-on options, _**[farmulated.com](https://farmulated.com/)**_ offers more information to help you learn about available products.
 
 For instance, an avid runner shared that after two weeks of using a 5000mg roll-on, post-run knee pain dropped from a “nagging 7” to a “barely there 2”.
 
