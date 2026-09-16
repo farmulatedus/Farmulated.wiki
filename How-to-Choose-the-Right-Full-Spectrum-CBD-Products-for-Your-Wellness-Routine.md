@@ -38,7 +38,7 @@ Finding the CBD product does not have to be complicated. Focus on sourcing, tran
 
 An approach can make choosing CBD much easier. By evaluating quality, testing, ingredients and convenience, you can identify a product that fits your wellness goals and preferences. Explore trusted options and review their testing information. Make your next CBD purchase with confidence.
 
-_**[Call Now](tel:8147967082)**_ to take the next step.
+Call Now to take the next step.
 
 **Call to Action**
 
