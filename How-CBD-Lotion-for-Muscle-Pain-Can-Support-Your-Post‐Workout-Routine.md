@@ -16,7 +16,7 @@ Consistency is important when developing healthy recovery habits. After exercisi
 
 Remember that recovery involves more than topical products. Getting enough sleep, eating balanced meals with sufficient protein, drinking water, and allowing your muscles time to recover are all important elements of an effective fitness plan.
 
-Call Nowto speak with our team about choosing a CBD daily lotion that fits your skincare preferences.
+Call Now to speak with our team about choosing a CBD daily lotion that fits your skincare preferences.
 
 **Tips for Choosing the Right CBD Lotion**
 
